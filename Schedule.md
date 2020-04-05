@@ -1,3 +1,6 @@
+# Issues
+[Issues](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues)
+
 # Status Icons
 ❌  Not started  
 ✔️  Complete  
