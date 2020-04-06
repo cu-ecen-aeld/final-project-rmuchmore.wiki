@@ -8,8 +8,25 @@
 🔴  Blocked  
 
 # Project Backlog
+RBF - Run/Break/Fix task that has higher risk
 
 | Target | Description | Status | Owner |
 | -------| ----------- | ------ | ----- |
 | Sprint 1 | Acquire H/W | ❌  | Royce |
-
+| Sprint 1 | Setup buildroot environment | ❌  | Royce | 
+| Sprint 1 | Read github site pertaining to H/W | ❌  | Royce | 
+| Sprint 1 | Setup and build kernel for BBB H/W platform | ❌  | Royce | 
+| Sprint 2 | Install image and verify boot - RBF | ❌  | Royce | 
+| Sprint 2 | Test network connectivity | ❌  | Royce | 
+| Sprint 2 | Understand how to configure CAN ports on BBB | ❌  | Royce | 
+| Sprint 2 | Understand existing CAN drivers and apps  | ❌  | Royce | 
+| Sprint 2 | Incorporate CAN ports into kernel build - RBF | ❌  | Royce | 
+| Sprint 3 | Validate CAN comm by connecting ports together (use existing app | ❌  | Royce | 
+| Sprint 3 | Study and experiment with example source code that uses CAN port | ❌  | Royce | 
+| Sprint 3 | Create app to open and use CAN port | ❌  | Royce | 
+| Sprint 3 | Understand OBDII protocol to communicate with vehicle | ❌  | Royce | 
+| Sprint 4 | Simulate vehicle on 1 CAN port | ❌  | Royce | 
+| Sprint 4 | Communicate with simulated vehicle on other CAN port - RBF | ❌  | Royce | 
+| Sprint ? | Acquire H/W to interface with real vehicle | ❌  | Royce | 
+| Sprint ? | Communicate with real vehicle - RBF | ❌  | Royce | 
+| Sprint ? | Log vehicle data | ❌  | Royce | 
