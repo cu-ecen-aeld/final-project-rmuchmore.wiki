@@ -12,7 +12,11 @@ The buildroot build system will be used for the project.
 The project will use the BeagleBone Black (BBB) H/W platfrom.
 
 # Open Source Projects Used
-TBD
+[VirtualBox](https://www.virtualbox.org/) - Virtual Linux machine v6.1
+[Ubuntu](https://ubuntu.com/) - Ubuntu Linux for Virtual machine v18.03
+[buildroot](https://buildroot.org/) - Linux kernel build tool v2019.05.x
+[Eclipse](https://www.eclipse.org/) - Integrated Development Environment for Linux
+GCC toolchain for Cortex ARM-A8
 
 # Previously Assigned Content
 None
