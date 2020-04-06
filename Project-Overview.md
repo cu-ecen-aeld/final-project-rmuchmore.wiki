@@ -3,6 +3,8 @@ The project will use an embedded Linux H/W platfrom.
 The embedded system will connect to a vehicle's On-Board Diagnostic 2 (OBDII) port.
 The embedded system will collect sample data from the vehicle.  
 
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/ECEN5013_Final_Project_Block_Diagram.png)
+
 # Target Build System
 The buildroot build system will be used for the project.
 
