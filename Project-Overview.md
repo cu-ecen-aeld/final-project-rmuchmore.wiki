@@ -16,7 +16,7 @@ The project will use the BeagleBone Black (BBB) H/W platfrom.
 [Ubuntu](https://ubuntu.com/) - Ubuntu Linux for Virtual machine v18.03  
 [buildroot](https://buildroot.org/) - Linux kernel build tool v2019.05.x  
 [Eclipse](https://www.eclipse.org/) - Integrated Development Environment for Linux  
-GCC toolchain for Cortex ARM-A8  
+[GNU](https://www.gnu.org/) - Toolchain for Cortex ARM-A8   
 
 # Previously Assigned Content
 None
