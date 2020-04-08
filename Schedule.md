@@ -12,8 +12,8 @@ RBF - Run/Break/Fix task that has higher risk
 
 | Target | Description | Status | Owner |
 | -------| ----------- | ------ | ----- |
-| Sprint 1 | [Acquire H/W](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/1) | ❌  | Royce |
-| Sprint 1 | [Setup buildroot environment](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/2) | ❌  | Royce | 
+| Sprint 1 | [Acquire H/W](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/1) | ✔️  | Royce |
+| Sprint 1 | [Setup buildroot environment](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/2) | ✔️  | Royce | 
 | Sprint 1 | [Read github site pertaining to H/W](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/3) | ❌  | Royce | 
 | Sprint 1 | [Setup and build kernel for BBB H/W platform](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/4) | ❌  | Royce | 
 | Sprint 2 | Install image and verify boot - RBF | ❌  | Royce | 
