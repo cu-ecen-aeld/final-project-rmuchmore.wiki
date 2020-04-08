@@ -27,13 +27,14 @@ None
 # New Content
 Linux kernel build for BeagleBone Black  
 CAN Driver  
+CAN Application  
 
 # Shared Material
 None
 
 # Source Code Organization
-Project and Source will be hosted here:
-https://github.com/cu-ecen-5013/final-project-rmuchmore
+Project, Kernerl, and Source will be hosted here:  
+https://github.com/cu-ecen-5013/final-project-rmuchmore  
 
 # Group Overview
 Me, Myself, and I
