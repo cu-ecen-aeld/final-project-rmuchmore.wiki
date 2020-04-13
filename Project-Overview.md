@@ -12,9 +12,9 @@ The buildroot build system will be used for the project.
 
 # Hardware Platform
 The project will use the BeagleBone Black (BBB) H/W platfrom.
-[BBB github](https://github.com/beagleboard/beaglebone-black)
-[Beagle Bone General](https://github.com/beagleboard)
-[BBB H/W Support - ECEN5013](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beaglebone-Black-Hardware-Support)
+[BBB github](https://github.com/beagleboard/beaglebone-black)  
+[Beagle Bone General](https://github.com/beagleboard)  
+[BBB H/W Support - ECEN5013](https://github.com/cu-ecen-5013/buildroot-assignments-base/wiki/Beaglebone-Black-Hardware-Support)  
 
 # Open Source Projects Used
 [VirtualBox](https://www.virtualbox.org/) - Virtual Linux machine v6.1  
