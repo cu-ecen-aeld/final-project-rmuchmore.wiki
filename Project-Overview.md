@@ -38,7 +38,7 @@ CAN Application
 None
 
 # Source Code Organization
-Project, Kernerl, and Source will be hosted here:  
+Project, Kernel, and Source will be hosted here:  
 https://github.com/cu-ecen-5013/final-project-rmuchmore  
 
 # Group Overview
