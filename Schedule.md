@@ -19,7 +19,7 @@ RBF - Run/Break/Fix task that has higher risk
 | Sprint 2 | [Install image and verify boot - RBF](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/5) | ✔️  | Royce | 
 | Sprint 2 | [Test network connectivity](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/6) | ✔️  | Royce | 
 | Sprint 2 | [Understand how to configure CAN ports on BBB](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/7) | ➕  | Royce | 
-| Sprint 2 | [Understand existing CAN drivers and apps](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/8)  | ➕  | Royce | 
+| Sprint 2 | [Understand existing CAN drivers and apps](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/8)  | ✔️  | Royce | 
 | Sprint 2 | [Incorporate CAN ports into kernel build - RBF](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/9) | ❌  | Royce | 
 | Sprint 3 | Validate CAN comm by connecting ports together (use existing app | ❌  | Royce | 
 | Sprint 3 | Study and experiment with example source code that uses CAN port | ❌  | Royce | 
