@@ -22,9 +22,9 @@ RBF - Run/Break/Fix task that has higher risk
 | Sprint 2 | [Understand existing CAN drivers and apps](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/8)  | ✔️  | Royce | 
 | Sprint 2 | [Incorporate CAN port driver into kernel build - RBF](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/7) | ✔️  | Royce | 
 | Sprint 2 | [Incorporate CAN port setup into kernel build, DTS updates - RBF](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/9) | ✔️  | Royce | 
-| Sprint 3 | Validate CAN comm by connecting ports together (use existing app) | ➕  | Royce | 
-| Sprint 3 | Study and experiment with example source code that uses CAN port | ➕  | Royce | 
-| Sprint 3 | Create app to open and use CAN port | ➕  | Royce | 
+| Sprint 3 | [Validate CAN comm by connecting ports together (use existing app)](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/11) | ➕  | Royce | 
+| Sprint 3 | [Study and experiment with example source code that uses CAN port](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/12) | ➕  | Royce | 
+| Sprint 3 | [Create apps to communicate over CAN port](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/13) | ➕  | Royce | 
 | Sprint 3 | Understand OBDII protocol to communicate with vehicle | ❌  | Royce | 
 | Sprint 4 | Simulate vehicle on 1 CAN port | ❌  | Royce | 
 | Sprint 4 | Communicate with simulated vehicle on other CAN port - RBF | ❌  | Royce | 
