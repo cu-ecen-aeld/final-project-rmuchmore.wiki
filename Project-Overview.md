@@ -92,7 +92,7 @@ There are scripts to bring up the CAN ports on boot.
 Me, Myself, and I
 
 # Student Video Demos
-[Demo]()  
+[Demo](https://github.com/cu-ecen-5013/final-project-rmuchmore/wiki/Project-Demo)  
 
 # Schedule page
 [Schedule](https://github.com/cu-ecen-5013/final-project-rmuchmore/wiki/Schedule)
