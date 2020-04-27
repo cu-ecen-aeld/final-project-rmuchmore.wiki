@@ -52,6 +52,9 @@ The ip application is a link to busybox.  This version of ip does not set the ca
 make menuconfig  
   Target packages -> Networking applications -> iproute2  
   
+Bringing up the CAN interface  
+[TI CAN driver guide](https://processors.wiki.ti.com/index.php/AM335X_DCAN_Driver_Guide#Files)  
+  
 # Shared Material
 None
 
