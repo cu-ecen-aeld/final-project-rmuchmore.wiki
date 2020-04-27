@@ -76,7 +76,7 @@ Project, Kernel, and Source will be hosted here:
 https://github.com/cu-ecen-5013/final-project-rmuchmore  
 The kernel is being built using buildroot 2019.05.x.  
 There is 1 external package, aesd-final, being added to the kernel.  
-[aesd-final](https://github.com/cu-ecen-5013/final-project-rmuchmore/tree/master/base_external/package/aesd-final)
+[aesd-final](https://github.com/cu-ecen-5013/final-project-rmuchmore/tree/master/base_external/package/aesd-final)  
 There is a DTS patch to enable the CAN ports.  
 [DTS Patch](https://github.com/cu-ecen-5013/final-project-rmuchmore/tree/master/base_external/patches/linux)  
 There are scripts to bring up the CAN ports on boot.  
