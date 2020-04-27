@@ -32,11 +32,11 @@ None
 # New Content
 Linux kernel build for BeagleBone Black  
 DTS to enable CAN ports
-[TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL) 
-[Example DTS Patch](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/base_external/patches/linux/0001-Added-UART-1-4-and-5-support-for-BeagleBone-Black.patch) 
-[CAN DTS Example](http://www.embedded-things.com/bbb/enable-canbus-on-the-beaglebone-black/) 
+[TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL)  
+[Example DTS Patch](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/base_external/patches/linux/0001-Added-UART-1-4-and-5-support-for-BeagleBone-Black.patch)  
+[CAN DTS Example](http://www.embedded-things.com/bbb/enable-canbus-on-the-beaglebone-black/)  
  
-CAN Driver 
+CAN Driver  
 CAN Application  
 
 # Shared Material
