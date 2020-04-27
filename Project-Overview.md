@@ -11,6 +11,8 @@ This setup will be used to validate the CAN interface functionality.
 
 ![Block Diagram](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/ECEN5013_Final_Project_Block_Diagram.png)
 
+![CAN Bus](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/BBB_CAN_BUS.jpg)
+
 # Target Build System
 The buildroot build system will be used for the project.
 
