@@ -1,6 +1,10 @@
 # Overview
 The project will use an embedded Linux H/W platfrom.
-The embedded system will connect to a vehicle's On-Board Diagnostic 2 (OBDII) port.
+The embedded system will connect to a vehicle's On-Board Diagnostic 2 (OBD2) port.
+The OBD2 port is connected to the vehicle's Emission Control Unit (ECU).  
+The ECU controls the check engine light on the vehicle's dashboard.
+The interface to the ECU is a Controller Area Network (CAN) bus.
+The Beagle Bone Black platform has hardware peripheral support 2 CAN ports.
 The embedded system will collect sample data from the vehicle.  
 The initial setup will be a loopback between CAN ports on the BeagleBone Black.  
 This setup will be used to validate the CAN interface functionality.  
