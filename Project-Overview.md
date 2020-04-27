@@ -24,14 +24,19 @@ The project will use the BeagleBone Black (BBB) H/W platfrom.
 [GNU](https://www.gnu.org/) - Toolchain for Cortex ARM-A8   
 
 # Previously Assigned Content
-None
+Ended up using the socket server as a base for the vehicle simulation app since the CAN interface was not completely functional.
 
 # Previously Discussed Content
 None
 
 # New Content
 Linux kernel build for BeagleBone Black  
-CAN Driver  
+DTS to enable CAN ports
+[TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL)
+[Example DTS Patch](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/base_external/patches/linux/0001-Added-UART-1-4-and-5-support-for-BeagleBone-Black.patch)
+[CAN DTS Example](http://www.embedded-things.com/bbb/enable-canbus-on-the-beaglebone-black/)
+
+CAN Driver
 CAN Application  
 
 # Shared Material
