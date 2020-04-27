@@ -31,6 +31,11 @@ None
 
 # New Content
 Linux kernel build for BeagleBone Black  
+
+General CAN Bus Info  
+[Wikipedia CAN Bus](https://en.wikipedia.org/wiki/CAN_bus)  
+[Kvaser CAN Tutorial](https://www.kvaser.com/can-protocol-tutorial/)  
+  
 DTS to enable CAN ports  
 [TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL)  
 [Example DTS Patch](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/base_external/patches/linux/0001-Added-UART-1-4-and-5-support-for-BeagleBone-Black.patch)  
@@ -55,6 +60,10 @@ make menuconfig
 Bringing up the CAN interface  
 [TI CAN driver guide](https://processors.wiki.ti.com/index.php/AM335X_DCAN_Driver_Guide#Files)  
   
+On-Board Diagnostics 2 (OBD2) info  
+[CAN OBD2 Protocol](https://github.com/Edragon/OBD/tree/master/ISO%2015031)  
+[OBD2 Messages](https://www.csselectronics.com/screen/page/simple-intro-obd2-explained/language/en)  
+
 # Shared Material
 None
 
