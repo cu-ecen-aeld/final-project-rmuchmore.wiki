@@ -39,6 +39,7 @@ Linux kernel build for BeagleBone Black
 General CAN Bus Info  
 [Wikipedia CAN Bus](https://en.wikipedia.org/wiki/CAN_bus)  
 [Kvaser CAN Tutorial](https://www.kvaser.com/can-protocol-tutorial/)  
+[BBB CAN Bus](https://nanopdf.com/download/dcanonbeaglebone_pdf)  
   
 DTS to enable CAN ports  
 [TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL)  
