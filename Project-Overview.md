@@ -9,9 +9,11 @@ The embedded system will collect sample data from the vehicle.
 The initial setup will be a loopback between CAN ports on the BeagleBone Black.  
 This setup will be used to validate the CAN interface functionality.  
 
-![Block Diagram](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/ECEN5013_Final_Project_Block_Diagram.png)
+![Block Diagram](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/ECEN5013_Final_Project_Block_Diagram.png)  
 
-![CAN Bus](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/BBB_CAN_BUS.jpg)
+![CAN Bus](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/BBB_CAN_BUS.jpg)  
+
+[Project Details](https://docs.google.com/document/d/1VfBm_7fNZaXQ5xkYhtyY32goEki5RdM7o48VoqBGcxQ/edit?usp=sharing)
 
 # Target Build System
 The buildroot build system will be used for the project.
