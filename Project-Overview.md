@@ -31,14 +31,27 @@ None
 
 # New Content
 Linux kernel build for BeagleBone Black  
-DTS to enable CAN ports
+DTS to enable CAN ports  
 [TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL)  
 [Example DTS Patch](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/base_external/patches/linux/0001-Added-UART-1-4-and-5-support-for-BeagleBone-Black.patch)  
 [CAN DTS Example](http://www.embedded-things.com/bbb/enable-canbus-on-the-beaglebone-black/)  
- 
+Add the patches directory to the global patch directories.  Use a space to separate directories.  
+make menuconfig  
+  Build options -> global patch directories ../base_external/patches  
+  
 CAN Driver  
+CAN driver included in the kernel  
+make linux-menuconfig  
+  Networking support -> CAN bus subsystem support -> CAN Device Drivers -> Bosch C_CAN/D_CAN devices -> Generic Platform Bus based C_CAN/D_CAN  
+  
 CAN Application  
-
+CAN tool includes in the kernel  
+make menuconfig  
+  Target packages -> Networking applications -> can-utils  
+The ip application is a link to busybox.  This version of ip does not set the can interface bitrate correctly.  Need to use a different ip application.  Add iproute2 to the build  
+make menuconfig  
+  Target packages -> Networking applications -> iproute2  
+  
 # Shared Material
 None
 
