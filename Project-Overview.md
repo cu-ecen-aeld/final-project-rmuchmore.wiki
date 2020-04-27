@@ -87,9 +87,12 @@ There is a DTS patch to enable the CAN ports.
 [DTS Patch](https://github.com/cu-ecen-5013/final-project-rmuchmore/tree/master/base_external/patches/linux)  
 There are scripts to bring up the CAN ports on boot.  
 [Boot Scripts](https://github.com/cu-ecen-5013/final-project-rmuchmore/tree/master/base_external/rootfs_overlay_beaglebone)  
-  
+
 # Group Overview
 Me, Myself, and I
+
+# Student Video Demos
+[Demo]()  
 
 # Schedule page
 [Schedule](https://github.com/cu-ecen-5013/final-project-rmuchmore/wiki/Schedule)
