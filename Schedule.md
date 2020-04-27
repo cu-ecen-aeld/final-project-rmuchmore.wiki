@@ -24,8 +24,8 @@ RBF - Run/Break/Fix task that has higher risk
 | Sprint 2 | [Incorporate CAN port setup into kernel build, DTS updates - RBF](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/9) | ✔️  | Royce | 
 | Sprint 3 | [Validate CAN comm by connecting ports together (use existing app)](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/11) | 🔴  | Royce | 
 | Sprint 3 | [Study and experiment with example source code that uses CAN port](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/12) | ✔️  | Royce | 
-| Sprint 3 | [Create apps to communicate over CAN port](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/13) | ➕  | Royce | 
-| Sprint 3 | Understand OBDII protocol to communicate with vehicle | ❌  | Royce | 
+| Sprint 3 | [Create apps to communicate over CAN port](https://github.com/cu-ecen-5013/final-project-rmuchmore/issues/13) | ✔️  | Royce | 
+| Sprint 3 | Understand OBDII protocol to communicate with vehicle | ✔️  | Royce | 
 | Sprint 4 | Simulate vehicle on 1 CAN port | ❌  | Royce | 
 | Sprint 4 | Communicate with simulated vehicle on other CAN port - RBF | ❌  | Royce | 
 | Sprint ? | Acquire H/W to interface with real vehicle | ❌  | Royce | 
