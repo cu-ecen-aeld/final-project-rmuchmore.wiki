@@ -11,7 +11,7 @@
 * Run vehicle simulation and scan tool to demonstrate connection to a vehicle.
 
 # Challenges
-* Bringing up an interface that is not supported by default.  This required a significant about of background research.    
+* Bringing up an interface that is not supported by default.  This required more time that expected to do background research.  
 * Misunderstood how to connect the CAN ports together to validate communication.  
 
 # Lessons Learned
