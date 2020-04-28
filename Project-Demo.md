@@ -1,5 +1,6 @@
 # Project Video
-
+[Demo Video](https://github.com/cu-ecen-5013/final-project-rmuchmore/blob/master/ECEN5013_Embedded_Linux_Final_Project_Demo.mp4)  
+  
 # Outline
 * Show BBB with connections used for development.
 * Development environment.  Host ran a Ubuntu virtual machine.  Host used buildroot to create root file system, kernel, etc.  Output of buildroot was an SD card image.  Copied image to Windows and used Rufus to copy image to SD card.  Powered BBB with 5V supply.  Connected serial port from BBB to host to see kernel boot messages.  Connected host to BBB over network with TeraTerm.
