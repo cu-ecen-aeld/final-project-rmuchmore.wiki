@@ -69,6 +69,9 @@ make menuconfig
   
 Bringing up the CAN interface  
 [TI CAN driver guide](https://processors.wiki.ti.com/index.php/AM335X_DCAN_Driver_Guide#Files)  
+
+CAN Transceivers  
+[waveshare SN65HVD230 CAN Board](https://www.amazon.com/gp/product/B00KM6XMXO/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)  
   
 On-Board Diagnostics 2 (OBD2) info  
 [CAN OBD2 Protocol](https://github.com/Edragon/OBD/tree/master/ISO%2015031)  
