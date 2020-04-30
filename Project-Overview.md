@@ -41,12 +41,12 @@ None
 # New Content
 Linux kernel build for BeagleBone Black  
 
-General CAN Bus Info  
+## General CAN Bus Info  
 [Wikipedia CAN Bus](https://en.wikipedia.org/wiki/CAN_bus)  
 [Kvaser CAN Tutorial](https://www.kvaser.com/can-protocol-tutorial/)  
 [BBB CAN Bus](https://nanopdf.com/download/dcanonbeaglebone_pdf)  
   
-DTS to enable CAN ports  
+## DTS to enable CAN ports  
 [TI Pin Mux Tool](http://www.ti.com/tool/PINMUXTOOL)  
 [Example DTS Patch](https://github.com/MohitRane8/buildroot-assignments-base/blob/hw-beaglebone-black-uart/base_external/patches/linux/0001-Added-UART-1-4-and-5-support-for-BeagleBone-Black.patch)  
 [CAN DTS Example](http://www.embedded-things.com/bbb/enable-canbus-on-the-beaglebone-black/)  
@@ -54,12 +54,12 @@ Add the patches directory to the global patch directories.  Use a space to separ
 make menuconfig  
   Build options -> global patch directories ../base_external/patches  
   
-CAN Driver  
+## CAN Driver  
 CAN driver included in the kernel  
 make linux-menuconfig  
   Networking support -> CAN bus subsystem support -> CAN Device Drivers -> Bosch C_CAN/D_CAN devices -> Generic Platform Bus based C_CAN/D_CAN  
   
-CAN Application  
+## CAN Application  
 CAN tool includes in the kernel  
 make menuconfig  
   Target packages -> Networking applications -> can-utils  
@@ -67,13 +67,13 @@ The ip application is a link to busybox.  This version of ip does not set the ca
 make menuconfig  
   Target packages -> Networking applications -> iproute2  
   
-Bringing up the CAN interface  
+## Bringing up the CAN interface  
 [TI CAN driver guide](https://processors.wiki.ti.com/index.php/AM335X_DCAN_Driver_Guide#Files)  
 
-CAN Transceivers  
+## CAN Transceivers  
 [waveshare SN65HVD230 CAN Board](https://www.amazon.com/gp/product/B00KM6XMXO/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1)  
   
-On-Board Diagnostics 2 (OBD2) info  
+## On-Board Diagnostics 2 (OBD2) info  
 [CAN OBD2 Protocol](https://github.com/Edragon/OBD/tree/master/ISO%2015031)  
 [OBD2 Messages](https://www.csselectronics.com/screen/page/simple-intro-obd2-explained/language/en)  
 
